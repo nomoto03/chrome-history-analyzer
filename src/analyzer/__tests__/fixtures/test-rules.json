@@ -1,0 +1,21 @@
+[
+  {
+    "id": "dev",
+    "displayName": "開発・技術",
+    "domains": ["github.com", "stackoverflow.com"],
+    "suffixes": [".github.io", ".readthedocs.io"]
+  },
+  {
+    "id": "entertainment",
+    "displayName": "エンタメ",
+    "domains": ["youtube.com", "netflix.com"]
+  },
+  {
+    "id": "search",
+    "displayName": "検索",
+    "domains": ["duckduckgo.com"],
+    "pathPatterns": [
+      { "domain": "google.com", "pathPrefix": "/search" }
+    ]
+  }
+]

@@ -1,0 +1,181 @@
+[
+  {
+    "id": "dev",
+    "displayName": "開発・技術",
+    "domains": [
+      "github.com",
+      "gitlab.com",
+      "bitbucket.org",
+      "stackoverflow.com",
+      "stackexchange.com",
+      "developer.mozilla.org",
+      "docs.microsoft.com",
+      "learn.microsoft.com",
+      "npmjs.com",
+      "crates.io",
+      "pkg.go.dev",
+      "pypi.org",
+      "zenn.dev",
+      "qiita.com",
+      "dev.to",
+      "medium.com",
+      "hackernews.com",
+      "news.ycombinator.com",
+      "vercel.com",
+      "netlify.com",
+      "cloudflare.com",
+      "aws.amazon.com",
+      "console.cloud.google.com",
+      "portal.azure.com",
+      "docs.anthropic.com",
+      "platform.openai.com"
+    ],
+    "suffixes": [
+      ".readthedocs.io",
+      ".github.io"
+    ]
+  },
+  {
+    "id": "entertainment",
+    "displayName": "エンタメ",
+    "domains": [
+      "youtube.com",
+      "netflix.com",
+      "primevideo.com",
+      "disneyplus.com",
+      "hulu.jp",
+      "abema.tv",
+      "tver.jp",
+      "nicovideo.jp",
+      "twitch.tv",
+      "crunchyroll.com",
+      "mangaplus.shueisha.co.jp",
+      "comic-walker.com",
+      "bookwalker.jp",
+      "spotify.com",
+      "music.apple.com",
+      "letterboxd.com",
+      "imdb.com"
+    ]
+  },
+  {
+    "id": "news",
+    "displayName": "ニュース",
+    "domains": [
+      "nhk.or.jp",
+      "asahi.com",
+      "mainichi.jp",
+      "yomiuri.co.jp",
+      "nikkei.com",
+      "reuters.com",
+      "bbc.com",
+      "bbc.co.uk",
+      "cnn.com",
+      "theguardian.com",
+      "techcrunch.com",
+      "theverge.com",
+      "arstechnica.com",
+      "wired.com",
+      "gigazine.net",
+      "itmedia.co.jp",
+      "gizmodo.jp"
+    ]
+  },
+  {
+    "id": "social",
+    "displayName": "SNS",
+    "domains": [
+      "twitter.com",
+      "x.com",
+      "facebook.com",
+      "instagram.com",
+      "threads.net",
+      "bsky.app",
+      "mastodon.social",
+      "reddit.com",
+      "discord.com",
+      "line.me",
+      "linkedin.com"
+    ]
+  },
+  {
+    "id": "productivity",
+    "displayName": "仕事・生産性",
+    "domains": [
+      "mail.google.com",
+      "calendar.google.com",
+      "docs.google.com",
+      "sheets.google.com",
+      "slides.google.com",
+      "drive.google.com",
+      "notion.so",
+      "obsidian.md",
+      "slack.com",
+      "teams.microsoft.com",
+      "outlook.live.com",
+      "outlook.office.com",
+      "trello.com",
+      "asana.com",
+      "figma.com",
+      "miro.com",
+      "zoom.us"
+    ]
+  },
+  {
+    "id": "shopping",
+    "displayName": "ショッピング",
+    "domains": [
+      "amazon.co.jp",
+      "amazon.com",
+      "rakuten.co.jp",
+      "shopping.yahoo.co.jp",
+      "mercari.com",
+      "kakaku.com",
+      "yodobashi.com"
+    ]
+  },
+  {
+    "id": "finance",
+    "displayName": "金融・マネー",
+    "domains": [
+      "sbisec.co.jp",
+      "rakuten-sec.co.jp",
+      "moneyforward.com",
+      "zaim.net",
+      "kabutan.jp",
+      "minkabu.jp",
+      "investing.com"
+    ],
+    "pathPatterns": [
+      { "domain": "yahoo.co.jp", "pathPrefix": "/finance" }
+    ]
+  },
+  {
+    "id": "learning",
+    "displayName": "学習",
+    "domains": [
+      "udemy.com",
+      "coursera.org",
+      "khanacademy.org",
+      "wikipedia.org",
+      "en.wikipedia.org",
+      "ja.wikipedia.org",
+      "duolingo.com",
+      "deepl.com",
+      "translate.google.com"
+    ]
+  },
+  {
+    "id": "search",
+    "displayName": "検索",
+    "domains": [
+      "search.yahoo.co.jp",
+      "duckduckgo.com"
+    ],
+    "pathPatterns": [
+      { "domain": "google.com",    "pathPrefix": "/search" },
+      { "domain": "google.co.jp",  "pathPrefix": "/search" },
+      { "domain": "bing.com",      "pathPrefix": "/search" }
+    ]
+  }
+]
