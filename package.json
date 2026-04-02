@@ -22,7 +22,7 @@
     "format:check": "prettier --check src"
   },
   "dependencies": {
-    "better-sqlite3": "^9.6.0",
+    "better-sqlite3": "^12.8.0",
     "commander": "^12.1.0",
     "dotenv": "^16.4.5"
   },
